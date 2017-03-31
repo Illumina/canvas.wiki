@@ -25,11 +25,11 @@ An example usage line for Canvas SPW looks like
                                multiple times.
       --mother=VALUE         Mother sample name
       --father=VALUE         Father sample name
-  -o, --output=VALUE         output directory (required)
-  -r, --reference=VALUE      Canvas-ready reference fasta file (required)
-  -g, --genome-folder=VALUE  folder that contains both genome.fa and
+      -o, --output=VALUE         output directory (required)
+      -r, --reference=VALUE      Canvas-ready reference fasta file (required)
+      -g, --genome-folder=VALUE  folder that contains both genome.fa and
                                GenomeSize.xml (required)
-  -f, --filter-bed=VALUE     .bed file of regions to skip (required)
+      -f, --filter-bed=VALUE     .bed file of regions to skip (required)
       --custom-parameters=VALUE
 
 The multi-sample ploidy.vcf lists ploidy for each region and sample with an example provided below; sample names should be the same as the ones in bam headers (SM tag).
@@ -42,6 +42,9 @@ The multi-sample ploidy.vcf lists ploidy for each region and sample with an exam
     chrX    2781479 .       N       <CNV>   .       PASS    END=155701383   CN      1       2       1
     chrX    156030895       .       N       <CNV>   .       PASS    END=156040895   CN      1       2       1
     chrY    0       .       N       <CNV>   .       PASS    END=57227415    CN      1       0       1
+
+# Sample names and de novo variant calling
+Canvas sample names are derived from bam header SM tags. Therefore, sample name headers in multisample SNV vcf, ploidy vcf and pedigree tags (proband, father, mother) should be identical to ones present in bam headers. If proband tag in not used, no de novo variant calling and reporting will be done.
 
 # Output
 The primary output from Canvas SPW are multi-sample and single-sample .vcf file compliant with the version 4.1.
