@@ -3,32 +3,32 @@ An example usage line for Canvas SPW looks like
 
 **Canvas SmallPedigree-WGS Options:**
 
-       -b, --bam=VALUE            sample .bam file. Option can be specified
-                               multiple times. (required)
-      --ploidy-vcf=VALUE     multisample .vcf file containing regions of
-                               known ploidy. Copy number calls matching the
-                               known ploidy in these regions will be considered
-                               non-variant
+       -b, --bam=VALUE           sample .bam file. Option can be specified
+                                 multiple times. (required)
+      --ploidy-vcf=VALUE         multisample .vcf file containing regions of
+                                 known ploidy. Copy number calls matching the
+                                 known ploidy in these regions will be considered
+                                 non-variant
       --sample-b-allele-vcf=VALUE
-                             multisample .vcf file containing SNV b-allele
-                               sites (only sites with PASS in the filter column
-                               will be used) (required) (either this option or
-                               option population-b-allele-vcf is required)
+                                 multisample .vcf file containing SNV b-allele
+                                 sites (only sites with PASS in the filter column
+                                 will be used) (required) (either this option or
+                                 option population-b-allele-vcf is required)
       --population-b-allele-vcf=VALUE
-                             vcf containing SNV b-allele sites in the
-                               population (only sites with PASS in the filter
-                               column will be used) (required) (either this
-                               option or option sample-b-allele-vcf is required)
+                                 vcf containing SNV b-allele sites in the
+                                 population (only sites with PASS in the filter
+                                 column will be used) (required) (either this
+                                 option or option sample-b-allele-vcf is required)
       --common-cnvs-bed=VALUE
-                             .bed file containing regions of known common CNVs
-      --proband=VALUE        Proband sample name. Option can be specified
-                               multiple times.
-      --mother=VALUE         Mother sample name
-      --father=VALUE         Father sample name
+                                 .bed file containing regions of known common CNVs
+      --proband=VALUE            Proband sample name. Option can be specified
+                                 multiple times.
+      --mother=VALUE             Mother sample name
+      --father=VALUE             Father sample name
       -o, --output=VALUE         output directory (required)
       -r, --reference=VALUE      Canvas-ready reference fasta file (required)
       -g, --genome-folder=VALUE  folder that contains both genome.fa and
-                               GenomeSize.xml (required)
+                                 GenomeSize.xml (required)
       -f, --filter-bed=VALUE     .bed file of regions to skip (required)
       --custom-parameters=VALUE
 
